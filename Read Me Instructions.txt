@@ -1,0 +1,35 @@
+"RUN ME - ConvertAllDocxToPdf.bat" is a Batch File linked to "ConvertAllDocxToPdf.vbs" (Script).
+
+Place these two files in the Test DOCS Directory and "RUN" the .BAT File.
+
+It will display (Open File - Security Warning), just click on "RUN"
+
+That's it...
+
+It will notify you when complete.
+
+
+
+
+
+PROCESS:
+
+Scan directory for DocX Files.
+
+Count DocX Files.
+
+Convert DocX Files to PDF.
+
+Inform you of pre converted files (no action taken).
+
+Inform you of files that do not convert.
+
+
+
+Include a log file for skipped and converted documents.
+
+(Delete if required.)
+
+
+
+Prompt to "exit"
